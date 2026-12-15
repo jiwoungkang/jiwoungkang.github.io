@@ -1,0 +1,74 @@
+
+/* Amethyst v1.1 — neutral surfaces, violet accent */
+:root {
+  --font-primary: InterVariable, Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-xs: .75rem; --text-sm: .875rem; --text-base: 1rem;
+  --text-h3: 1.25rem; --text-h2: 1.75rem; --text-h1: 2.25rem;
+  --text-display: clamp(2rem, 5vw, 3rem); --leading-body: 1.7;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px;
+  --radius-sm: 6px; --radius-md: 10px; --radius-lg: 14px;
+  --content-max: 1360px; --reading-max: 70ch;
+  --motion-fast: 140ms; --motion-normal: 220ms;
+  color-scheme: light;
+  --bg: #FAFAFA;
+  --surface: #FFFFFF;
+  --subtle: #F0F1F3;
+  --text: #24262B;
+  --muted: #565B65;
+  --accent: #6D28D9;
+  --brand: #8B5CF6;
+  --on-accent: #FFFFFF;
+  --line: #777C86;
+  --edge: #767B85;
+  --focus: #6D28D9;
+  --link: #444951;
+  --topic: #7651B5;
+  --concept: #747985;
+  --method: #666C78;
+  --publication: #79529F;
+  --project: #85538A;
+  --note: #71647F;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark;
+  --bg: #191A1E;
+  --surface: #222328;
+  --subtle: #2D2F36;
+  --text: #F1F2F5;
+  --muted: #B5B8C1;
+  --accent: #C4B5FD;
+  --brand: #8B5CF6;
+  --on-accent: #25183E;
+  --line: #797E88;
+  --edge: #858A94;
+  --focus: #C4B5FD;
+  --link: #D7D9DF;
+  --topic: #A78BFA;
+  --concept: #A6AAB3;
+  --method: #B0B4BF;
+  --publication: #C4B5FD;
+  --project: #BDA0D4;
+  --note: #A99DBB;
+} }
+:root[data-theme="dark"] { color-scheme: dark;
+  --bg: #191A1E;
+  --surface: #222328;
+  --subtle: #2D2F36;
+  --text: #F1F2F5;
+  --muted: #B5B8C1;
+  --accent: #C4B5FD;
+  --brand: #8B5CF6;
+  --on-accent: #25183E;
+  --line: #797E88;
+  --edge: #858A94;
+  --focus: #C4B5FD;
+  --link: #D7D9DF;
+  --topic: #A78BFA;
+  --concept: #A6AAB3;
+  --method: #B0B4BF;
+  --publication: #C4B5FD;
+  --project: #BDA0D4;
+  --note: #A99DBB;
+}
+@media (prefers-reduced-motion: reduce) { :root { --motion-fast: 0ms; --motion-normal: 0ms; } }
+

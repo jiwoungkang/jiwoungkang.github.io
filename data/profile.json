@@ -1,0 +1,41 @@
+{
+  "name": "Jiwoung Kang",
+  "role": "M.A. student in Library and Information Science",
+  "affiliation": "Yonsei University · Simmons University (dual degree)",
+  "email": "iwtbam329@gmail.com",
+  "photo": "assets/images/profile.webp",
+  "cv": "assets/files/Jiwoung-Kang-CV.pdf",
+  "links": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0009-0000-6477-3246"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/jiwoungkang"
+    },
+    {
+      "label": "i-Lab · Yonsei University",
+      "url": "https://ilab.yonsei.ac.kr"
+    },
+    {
+      "label": "Yonsei · Library and Information Science",
+      "url": "https://yslis.yonsei.ac.kr/doai/index.do"
+    },
+    {
+      "label": "Simmons · Library and Information Science",
+      "url": "https://www.simmons.edu/academics/programs/library-and-information-science-ms"
+    }
+  ],
+  "education": [
+    "M.A. in Library and Information Science — Yonsei University (Mar 2025 – Present; expected Aug 2028)",
+    "M.S. in Library and Information Science — Simmons University (Sep 2026 – Present; expected Aug 2027); concentration: Information Science and Technology",
+    "B.A. in Japanese Language and Literature; B.L.S. in Library and Information Science — Myongji University (Mar 2019 – Feb 2025); Summa Cum Laude"
+  ],
+  "experience": [
+    "i-Lab, Yonsei University — M.A. student; advisor: Dr. Jee Yeon Lee.",
+    "Dual-degree program — Yonsei University and Simmons University.",
+    "Simmons University — academic advisor: Dr. Don Simmons.",
+    "Research student, Yonsei University (Sep 2025 – Present); bibliometric research on Human–AI Interaction."
+  ]
+}

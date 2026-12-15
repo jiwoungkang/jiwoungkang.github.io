@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research graph v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "language",
+    "releaseStatus",
+    "nodes",
+    "links"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "language": {
+      "const": "en"
+    },
+    "releaseStatus": {
+      "enum": [
+        "draft",
+        "public"
+      ]
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "label",
+          "description",
+          "status",
+          "visibility",
+          "provenance",
+          "aliases"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-{1,2}[a-z0-9]+)*$"
+          },
+          "type": {
+            "enum": [
+              "researcher",
+              "topic",
+              "concept",
+              "method",
+              "publication",
+              "project",
+              "note"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "proposed"
+            ]
+          },
+          "visibility": {
+            "enum": [
+              "public",
+              "draft"
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "user_statement",
+              "design_proposal",
+              "verified_source"
+            ]
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "label_status": {
+            "enum": [
+              "confirmed",
+              "proposed"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "doi": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 1000,
+            "maximum": 9999
+          },
+          "updated": {
+            "type": "string",
+            "format": "date"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "method_status": {
+            "enum": [
+              "interested",
+              "experienced"
+            ]
+          }
+        }
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "target",
+          "relation",
+          "status",
+          "provenance",
+          "note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-{1,2}[a-z0-9]+)*$"
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-{1,2}[a-z0-9]+)*$"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-{1,2}[a-z0-9]+)*$"
+          },
+          "relation": {
+            "enum": [
+              "interested_in",
+              "topic_context",
+              "broader_than",
+              "related_to",
+              "authored",
+              "contributed_to",
+              "examines",
+              "uses_method",
+              "produces",
+              "documents"
+            ]
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "proposed"
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "user_statement",
+              "design_proposal",
+              "verified_source"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    }
+  }
+}

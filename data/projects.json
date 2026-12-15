@@ -1,0 +1,43 @@
+[
+  {
+    "id": "library-data-dashboard-2026",
+    "title": "Library Data Observation & Dashboard Development Project",
+    "year": 2026,
+    "period": "May 2026 – Aug 2026",
+    "projectStatus": "Completed",
+    "status": "confirmed",
+    "visibility": "public",
+    "description": "Seoul Metropolitan Library · Yonsei University, Research Institute for Academic Library Development",
+    "contribution": [
+      "Conducted observational research on library data practices.",
+      "Contributed to dashboard development."
+    ]
+  },
+  {
+    "id": "library-social-operating-systems-2026",
+    "title": "Library as Social Operating Systems for Sustainable Growth in the AI Era",
+    "year": 2026,
+    "period": "Mar 2026 – Apr 2026",
+    "projectStatus": "Completed",
+    "status": "confirmed",
+    "visibility": "public",
+    "description": "Gyeonggi Library · Yonsei University, Research Institute for Academic Library Development",
+    "contribution": [
+      "Provided AI literacy coaching using Yonsei University’s generative AI platform."
+    ]
+  },
+  {
+    "id": "national-library-disabled-2025",
+    "title": "Research Project with the National Library for the Disabled (Republic of Korea)",
+    "year": 2025,
+    "period": "Jan 2025 – Aug 2025",
+    "projectStatus": "Completed",
+    "status": "confirmed",
+    "visibility": "public",
+    "description": "National Library for the Disabled · Yonsei University, Research Institute for Academic Library Development",
+    "contribution": [
+      "Conducted legal and policy research.",
+      "Organized regulations and edited the final report."
+    ]
+  }
+]

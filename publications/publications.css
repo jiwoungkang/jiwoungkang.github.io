@@ -1,0 +1,43 @@
+/* Publications v0.5.0 — isolated from Home and Research. */
+#page-publications .page-head{padding:40px 0 34px;gap:10px}
+#page-publications .page-head h1{font-size:clamp(32px,4vw,46px)}
+#page-publications .page-head .eyebrow{color:var(--card-index,var(--accent));letter-spacing:.1em}
+#page-publications .page-head p{font-size:16px;max-width:85ch}
+.pub-catalog{max-width:1120px;min-width:0}
+.pub-toolbar{display:grid;grid-template-columns:minmax(180px,2.1fr) minmax(135px,1fr) minmax(100px,.65fr) auto;gap:16px;align-items:end;padding:20px 0 24px;border-block:1px solid var(--section-rule,var(--line))}
+.pub-toolbar label{display:grid;gap:6px;color:var(--muted);font-size:13px;font-weight:550;min-width:0}
+.pub-toolbar input,.pub-toolbar select,.pub-toolbar button{min-height:44px;font-size:14px;max-width:100%;min-width:0;width:100%}
+.pub-toolbar button{background:transparent;color:var(--content-link,var(--accent));white-space:nowrap}
+.pub-toolbar button:hover{background:var(--subtle)}
+.pub-count{font-size:13px;color:var(--muted);margin:18px 0 8px}
+.pub-list{min-width:0}
+.pub-year-group{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;border-top:1px solid var(--section-rule,var(--line));padding:26px 0 8px}
+.pub-year-group h2{font-size:clamp(24px,3vw,31px);font-weight:600;color:var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.pub-year-items{min-width:0;display:grid}
+.pub-record{display:grid;gap:8px;padding:0 0 24px;min-width:0;overflow-wrap:anywhere;scroll-margin-top:24px}
+.pub-record+.pub-record{border-top:1px solid var(--section-rule,var(--line));padding-top:24px}
+.pub-type{font-size:11px;letter-spacing:.075em;text-transform:uppercase;color:var(--card-index,var(--accent));font-weight:600}
+.pub-record h3{font-size:clamp(18px,2vw,22px);font-weight:650;line-height:1.4;letter-spacing:-.02em;max-width:85ch}
+.pub-authors{font-size:15px;color:var(--muted);max-width:100%;line-height:1.6}
+.pub-authors strong{color:var(--text);font-weight:650}
+.pub-venue{font-size:14px;color:var(--muted);max-width:100%}
+.pub-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px;margin-top:5px}
+.pub-actions a,.pub-record summary,.pub-copy{font-size:14px;color:var(--content-link,var(--accent));text-decoration:underline;text-underline-offset:4px;font-weight:550;cursor:pointer}
+.pub-actions a{display:inline-flex;align-items:center;min-height:32px}
+.pub-actions a:hover,.pub-record summary:hover,.pub-copy:hover{color:var(--accent)}
+.pub-record details{border-top:1px solid var(--section-rule,var(--line));padding-top:8px;margin-top:4px}
+.pub-record summary{min-height:32px;padding:3px 0;line-height:1.6;width:fit-content}
+.pub-record details p{color:var(--muted);font-size:14px;max-width:85ch;padding:5px 0 10px;white-space:pre-line}
+.pub-record pre{font:13px/1.65 ui-monospace,SFMono-Regular,monospace;background:var(--surface);border:1px solid var(--section-rule,var(--line));border-radius:6px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+.pub-copy{background:transparent;padding:6px 10px;min-height:40px}
+.pub-copy-status{font-size:13px;color:var(--muted);margin-left:10px}
+.pub-empty{border-top:1px solid var(--section-rule,var(--line));border-bottom:1px solid var(--section-rule,var(--line));padding:30px 0 38px;display:grid;gap:8px}
+.pub-empty h2{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.pub-empty p{color:var(--muted);font-size:15px}
+@media(max-width:760px){.pub-toolbar{grid-template-columns:1fr 1fr;gap:12px}.pub-toolbar label:first-child{grid-column:1/-1}.pub-toolbar button{grid-column:1/-1;width:fit-content}.pub-year-group{grid-template-columns:1fr;gap:16px;padding-top:22px}.pub-year-group h2{font-size:24px}}
+@media(max-width:360px){.pub-toolbar{grid-template-columns:1fr}.pub-copy-status{display:block;margin-left:0}}
+
+/* Content-aware footer: never fixed or overlaid. */
+body[data-page="publications"]{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+body[data-page="publications"]>main.wrap{flex:1 0 auto;width:100%;margin:0 auto}
+body[data-page="publications"]>header,body[data-page="publications"]>footer{flex-shrink:0}

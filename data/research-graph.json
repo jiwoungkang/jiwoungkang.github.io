@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "0.1.0",
+  "language": "en",
+  "releaseStatus": "public",
+  "nodes": [
+    {
+      "id": "researcher-jiwoung-kang",
+      "type": "researcher",
+      "label": "Jiwoung Kang",
+      "description": "Graduate student in Library and Information Science at Yonsei University and Simmons University (dual-degree program).",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "topic-human-ai",
+      "type": "topic",
+      "label": "Human-AI Interaction",
+      "description": "Interaction between people and AI systems.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "topic-bias",
+      "type": "topic",
+      "label": "Algorithmic Bias",
+      "description": "Bias in algorithmic systems and its consequences.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "topic-libraries",
+      "type": "topic",
+      "label": "AI in Libraries",
+      "description": "Applications and implications of AI in library environments.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [
+        "Intersection of AI with Library"
+      ],
+      "label_status": "confirmed"
+    },
+    {
+      "id": "concept-human-ai-collaboration",
+      "type": "concept",
+      "label": "Human-AI Collaboration",
+      "description": "How people and AI systems work together to accomplish tasks.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [
+        "Human–AI Collaboration"
+      ]
+    },
+    {
+      "id": "concept-user-experience",
+      "type": "concept",
+      "label": "User Experience",
+      "description": "How people perceive, use, and experience AI-enabled systems.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [
+        "UX"
+      ]
+    },
+    {
+      "id": "concept-ai-assisted-decision-making",
+      "type": "concept",
+      "label": "AI-assisted Decision Making",
+      "description": "How AI supports human judgment and decision-making.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [
+        "AI-assisted decision-making"
+      ]
+    },
+    {
+      "id": "concept-bias-mitigation",
+      "type": "concept",
+      "label": "Bias Mitigation",
+      "description": "Approaches to identifying and reducing harmful bias in algorithmic systems.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "concept-ai-powered-library-services",
+      "type": "concept",
+      "label": "AI-powered Library Services",
+      "description": "The use of AI to support and improve library services.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "concept-ai-governance-in-libraries",
+      "type": "concept",
+      "label": "AI Governance in Libraries",
+      "description": "Policies, oversight, and responsible use of AI in library settings.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": []
+    },
+    {
+      "id": "concept-algorithmic-management",
+      "type": "concept",
+      "label": "Algorithmic Management",
+      "description": "The use of algorithmic tools to support or automate managerial tasks, such as work allocation, monitoring, and performance evaluation.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [],
+      "source_url": "https://www.oecd.org/en/topics/sub-issues/ai-and-work.html"
+    },
+    {
+      "id": "method-data-science",
+      "type": "method",
+      "label": "Data Science",
+      "description": "Exploring data-driven approaches to studying AI and information environments. Methodological interest; not a claim of prior research experience.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [],
+      "method_status": "interested"
+    },
+    {
+      "id": "method-computational-analysis",
+      "type": "method",
+      "label": "Computational Analysis",
+      "description": "Exploring computational techniques for analyzing information and algorithmic systems. Methodological interest; not a claim of prior research experience.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [],
+      "method_status": "interested"
+    },
+    {
+      "id": "method-text-mining",
+      "type": "method",
+      "label": "Text Mining",
+      "description": "Exploring methods for extracting patterns and insights from textual data. Methodological interest; not a claim of prior research experience.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [],
+      "method_status": "interested"
+    },
+    {
+      "id": "method-user-studies",
+      "type": "method",
+      "label": "User Studies",
+      "description": "Exploring how people interact with, perceive, and experience information systems. Methodological interest; not a claim of prior research experience.",
+      "status": "confirmed",
+      "visibility": "public",
+      "provenance": "user_statement",
+      "aliases": [
+        "User Research"
+      ],
+      "method_status": "interested"
+    }
+  ],
+  "links": [
+    {
+      "id": "researcher-jiwoung-kang--interested-in--topic-human-ai",
+      "source": "researcher-jiwoung-kang",
+      "target": "topic-human-ai",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research interest explicitly supplied by the owner; not a claim of completed research."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--topic-bias",
+      "source": "researcher-jiwoung-kang",
+      "target": "topic-bias",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research interest explicitly supplied by the owner; not a claim of completed research."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--topic-libraries",
+      "source": "researcher-jiwoung-kang",
+      "target": "topic-libraries",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research interest explicitly supplied by the owner; not a claim of completed research."
+    },
+    {
+      "id": "concept-human-ai-collaboration--topic-context--topic-human-ai",
+      "source": "concept-human-ai-collaboration",
+      "target": "topic-human-ai",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-user-experience--topic-context--topic-human-ai",
+      "source": "concept-user-experience",
+      "target": "topic-human-ai",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-ai-assisted-decision-making--topic-context--topic-human-ai",
+      "source": "concept-ai-assisted-decision-making",
+      "target": "topic-human-ai",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-bias-mitigation--topic-context--topic-bias",
+      "source": "concept-bias-mitigation",
+      "target": "topic-bias",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-ai-powered-library-services--topic-context--topic-libraries",
+      "source": "concept-ai-powered-library-services",
+      "target": "topic-libraries",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-ai-governance-in-libraries--topic-context--topic-libraries",
+      "source": "concept-ai-governance-in-libraries",
+      "target": "topic-libraries",
+      "relation": "topic_context",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Research context selected by the owner; not a strict hierarchical or research-output claim."
+    },
+    {
+      "id": "concept-algorithmic-management--related-to--topic-bias",
+      "source": "concept-algorithmic-management",
+      "target": "topic-bias",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "verified_source",
+      "note": "Algorithmic management may raise bias and fairness concerns; it is not a subtype of algorithmic bias.",
+      "source_url": "https://www.oecd.org/en/publications/how-widespread-is-algorithmic-management-in-workplaces_cda7a114-en/full-report.html"
+    },
+    {
+      "id": "concept-algorithmic-management--related-to--topic-human-ai",
+      "source": "concept-algorithmic-management",
+      "target": "topic-human-ai",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "design_proposal",
+      "note": "Cross-domain association: human interaction with algorithmic systems at work. Editorial semantic link, not a claim of completed research."
+    },
+    {
+      "id": "concept-algorithmic-management--related-to--concept-ai-assisted-decision-making",
+      "source": "concept-algorithmic-management",
+      "target": "concept-ai-assisted-decision-making",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "verified_source",
+      "note": "Algorithmic management can support or automate managerial decisions. Not all algorithmic management uses AI.",
+      "source_url": "https://www.oecd.org/en/topics/sub-issues/ai-and-work.html"
+    },
+    {
+      "id": "concept-algorithmic-management--related-to--concept-bias-mitigation",
+      "source": "concept-algorithmic-management",
+      "target": "concept-bias-mitigation",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "design_proposal",
+      "note": "Bias mitigation is a potential concern in algorithmic management systems; an editorial association, not a claim of a completed study."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--method-data-science",
+      "source": "researcher-jiwoung-kang",
+      "target": "method-data-science",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Explicitly selected methodological interest; does not assert previous use or proficiency."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--method-computational-analysis",
+      "source": "researcher-jiwoung-kang",
+      "target": "method-computational-analysis",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Explicitly selected methodological interest; does not assert previous use or proficiency."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--method-text-mining",
+      "source": "researcher-jiwoung-kang",
+      "target": "method-text-mining",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Explicitly selected methodological interest; does not assert previous use or proficiency."
+    },
+    {
+      "id": "researcher-jiwoung-kang--interested-in--method-user-studies",
+      "source": "researcher-jiwoung-kang",
+      "target": "method-user-studies",
+      "relation": "interested_in",
+      "status": "confirmed",
+      "provenance": "user_statement",
+      "note": "Explicitly selected methodological interest; does not assert previous use or proficiency."
+    },
+    {
+      "id": "method-text-mining--related-to--method-computational-analysis",
+      "source": "method-text-mining",
+      "target": "method-computational-analysis",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "design_proposal",
+      "note": "Text mining is a computational approach for analyzing text. Conceptual navigation link, not evidence of the owner having applied this method."
+    },
+    {
+      "id": "method-data-science--related-to--method-computational-analysis",
+      "source": "method-data-science",
+      "target": "method-computational-analysis",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "design_proposal",
+      "note": "Computational analysis is commonly used within data science. Conceptual navigation link, not evidence of the owner having applied this method."
+    },
+    {
+      "id": "method-user-studies--related-to--concept-user-experience",
+      "source": "method-user-studies",
+      "target": "concept-user-experience",
+      "relation": "related_to",
+      "status": "confirmed",
+      "provenance": "design_proposal",
+      "note": "User studies can help investigate user experience. Conceptual navigation link, not evidence of the owner having applied this method."
+    }
+  ]
+}
