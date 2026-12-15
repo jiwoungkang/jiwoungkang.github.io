@@ -1,7 +1,4 @@
 // CV-only progressive enhancement; the academic record is readable without JavaScript.
-const printButton = document.getElementById('cv-print');
-printButton.hidden = false;
-printButton.addEventListener('click', () => window.print());
 const download = document.getElementById('cv-download');
 async function enablePdf(){
   try {
@@ -18,6 +15,6 @@ async function enablePdf(){
     download.href = url.href;
     download.setAttribute('download', 'Jiwoung-Kang-CV.pdf');
     download.hidden = false;
-  } catch { /* Optional attachment unavailable; keep the web CV and print action. */ }
+  } catch { /* Optional attachment unavailable; keep the web CV and its static download link. */ }
 }
 enablePdf();

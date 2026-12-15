@@ -1,2 +1,2 @@
 Jiwoung Kang — Academic Website
-v0.9.0
+v0.9.1
